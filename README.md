@@ -146,5 +146,12 @@ Precalculus, Differential Calculus, Integral Calculus, Multivariate Calculus
 
 Course: https://www.khanacademy.org/math/calculus-home
 
+### Math for Machine Learning
+*by QuiddityML*
+
+Linear algebra, calculus and optimization, probability and statistics, and information theory, each taught with the ML idea it is used for, through short lessons, hands-on exercises, and spaced repetition to review what you learned.
+
+Course: https://quiddityml.com/?utm_source=github&utm_medium=awesome&utm_campaign=dair-ai-mathematics-for-ml
+
 ---
 This collection is far from exhaustive but it should provide a good foundation to start learning some of the mathematical concepts used in machine learning. Reach out on [Twitter](https://twitter.com/omarsar0) if you have any questions.
